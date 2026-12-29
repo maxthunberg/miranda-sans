@@ -1,14 +1,16 @@
 # Miranda Sans
 
-Miranda Sans is a contemporary sans-serif typeface designed for clarity, balance, and everyday digital use.
+**[Try Miranda Sans and download it for free](https://thunatype.com/typefaces/miranda-sans)** | [Get it on Google Fonts](https://fonts.google.com/specimen/Miranda+Sans) | [Fonts that pair well with it](https://thunatype.com/guides/miranda-sans-font-pairings)
 
-The typeface is built with an emphasis on open shapes, consistent rhythm, and predictable behavior across weights, making it suitable for interfaces, long-form text, and editorial contexts.
+Miranda Sans is a contemporary, slightly techy sans serif typeface, designed to be easy to read on screens.
+
+It has closed shapes, a consistent rhythm and predictable behavior across weights, which makes it suitable for interfaces, long-form text and editorial design.
 
 Miranda Sans is available as a variable font and includes carefully crafted static instances for environments where variable fonts are not supported.
 
 <br>
 
-[![Miranda Sans Image 1](documentation/article/image-1.png)](https://maxthunberg.com/projects/miranda-sans/)
+[![Miranda Sans Image 1](documentation/article/image-1.png)](https://thunatype.com/typefaces/miranda-sans)
 
 ## Information
 
@@ -20,13 +22,13 @@ Miranda Sans is available as a variable font and includes carefully crafted stat
 - Broad Latin language support
 
 ## Example images
-[![Miranda Sans Image 2](documentation/article/image-2.png)](https://maxthunberg.com/projects/miranda-sans/)
+[![Miranda Sans Image 2](documentation/article/image-2.png)](https://thunatype.com/typefaces/miranda-sans)
 
-[![Miranda Sans Image 3](documentation/article/image-3.png)](https://maxthunberg.com/projects/miranda-sans/)
+[![Miranda Sans Image 3](documentation/article/image-3.png)](https://thunatype.com/typefaces/miranda-sans)
 
-[![Miranda Sans Image 4](documentation/article/image-4.png)](https://maxthunberg.com/projects/miranda-sans/)
+[![Miranda Sans Image 4](documentation/article/image-4.png)](https://thunatype.com/typefaces/miranda-sans)
 
-[![Miranda Sans Image 5](documentation/article/image-5.png)](https://maxthunberg.com/projects/miranda-sans/)
+[![Miranda Sans Image 5](documentation/article/image-5.png)](https://thunatype.com/typefaces/miranda-sans)
 
 ## Variable font
 
@@ -74,5 +76,5 @@ Here are all styles supported by Miranda Sans:
 
 ## About designer
 
-Miranda Sans is designed by [Max Thunberg](https://maxthunberg.com/)
+Miranda Sans is designed by [Max Thunberg](https://thunatype.com/about) at [thuna type](https://thunatype.com), a small Swedish type foundry.
 
