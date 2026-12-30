@@ -74,6 +74,29 @@ Here are all styles supported by Miranda Sans:
 | SemiBold             | SemiBold Italic      | 600
 | Bold                 | Bold Italic          | 700
 
+## Building the fonts
+
+The fonts are built from the Glyphs sources in `sources/` with [gftools](https://github.com/googlefonts/gftools). The Python packages needed are listed in `requirements.txt`.
+
+Create a virtual environment and install the packages:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Then run the build script. The virtual environment must be activated first, as the script does not do this itself:
+
+```bash
+source .venv/bin/activate
+./scripts/build_fonts.sh
+```
+
+The script builds the variable, static (TTF and OTF) and web fonts, applies fixes to font metadata and naming, and runs FontBakery checks on the variable and static TTF fonts.
+
+**Note:** The script deletes and replaces existing font files in `fonts/`.
+
 ## About designer
 
 Miranda Sans is designed by [Max Thunberg](https://thunatype.com/about) at [thuna type](https://thunatype.com), a small Swedish type foundry.

@@ -1,5 +1,5 @@
 name: "Miranda Sans"
-designer: "Max Thunberg"
+designer: "Max Thunberg, thuna type"
 license: "OFL"
 category: "SANS_SERIF"
 date_added: "2025-12-23"
@@ -37,6 +37,5 @@ source {
 subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
-subsets: "vietnamese"
 
-minisite_url: "https://maxthunberg.com/?gf=miranda-sans"
+minisite_url: "https://thunatype.com/typefaces/miranda-sans"
