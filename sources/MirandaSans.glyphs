@@ -1,6 +1,20 @@
 {
-.appVersion = "3507";
+.appVersion = "3436";
 .formatVersion = 3;
+DisplayStrings = (
+"/.notdef",
+"ª",
+"Ǵá",
+"aæ",
+"aáăǎâäàāaąåãaaaaæ
+Every thung
+Overy",
+t,
+"Ewlvawer
+Ev",
+"aáăǎâäàā",
+"GǴgǵ"
+);
 axes = (
 {
 name = Weight;
@@ -34,7 +48,7 @@ name = "Use Typo Metrics";
 value = 1;
 }
 );
-date = "2026-01-31 14:55:40 +0000";
+date = "2026-12-30 15:14:26 +0000";
 familyName = "Miranda Sans";
 featurePrefixes = (
 {
@@ -300,7 +314,7 @@ value = 990;
 },
 {
 name = winDescent;
-value = 240;
+value = 248;
 },
 {
 name = hheaAscender;
@@ -386,7 +400,7 @@ value = 990;
 },
 {
 name = winDescent;
-value = 240;
+value = 248;
 },
 {
 name = hheaAscender;
@@ -2044,7 +2058,7 @@ unicode = 208;
 glyphname = E;
 kernLeft = I;
 kernRight = E;
-lastChange = "2026-01-30 22:55:11 +0000";
+lastChange = "2026-12-30 14:43:22 +0000";
 layers = (
 {
 anchors = (
@@ -3261,6 +3275,42 @@ width = 710;
 );
 subCategory = Uppercase;
 unicode = 71;
+},
+{
+glyphname = Gacute;
+kernLeft = C;
+kernRight = G;
+lastChange = "2026-12-30 15:14:04 +0000";
+layers = (
+{
+layerId = "05246BF3-0764-4143-87C4-5D2B296D3790";
+shapes = (
+{
+ref = G;
+},
+{
+pos = (287,210);
+ref = acutecomb;
+}
+);
+width = 730;
+},
+{
+layerId = "B51EB05F-9FBB-4087-814F-400611B2D4B0";
+shapes = (
+{
+ref = G;
+},
+{
+pos = (257,200);
+ref = acutecomb;
+}
+);
+width = 710;
+}
+);
+subCategory = Uppercase;
+unicode = 500;
 },
 {
 glyphname = Gbreve;
@@ -9774,7 +9824,7 @@ subCategory = Uppercase;
 glyphname = a;
 kernLeft = a;
 kernRight = a;
-lastChange = "2026-01-30 11:00:38 +0000";
+lastChange = "2026-12-30 14:40:23 +0000";
 layers = (
 {
 anchors = (
@@ -10246,7 +10296,7 @@ unicode = 257;
 glyphname = aogonek;
 kernLeft = a;
 kernRight = a;
-lastChange = "2026-02-06 15:14:23 +0000";
+lastChange = "2026-12-30 14:39:31 +0000";
 layers = (
 {
 anchors = (
@@ -10319,10 +10369,10 @@ nodes = (
 (424,530,o),
 (265,530,cs),
 (158,530,o),
-(83,475,o),
-(63,385,c),
-(158,385,l),
-(168,425,o),
+(83,485,o),
+(63,395,c),
+(158,395,l),
+(168,435,o),
 (212,450,o),
 (265,450,cs),
 (375,450,o),
@@ -10442,13 +10492,13 @@ nodes = (
 (434,540,o),
 (275,540,cs),
 (148,540,o),
-(68,475,o),
-(48,365,c),
-(193,365,l),
-(201,395,o),
-(222,427,o),
+(68,485,o),
+(48,375,c),
+(193,375,l),
+(201,405,o),
+(222,430,o),
 (275,430,cs),
-(355,434,o),
+(355,430,o),
 (380,395,o),
 (380,310,c),
 (255,310,ls),
@@ -10568,7 +10618,7 @@ unicode = 227;
 glyphname = ae;
 kernLeft = a;
 kernRight = e;
-lastChange = "2026-01-31 10:21:49 +0000";
+lastChange = "2026-12-30 14:42:34 +0000";
 layers = (
 {
 anchors = (
@@ -10657,14 +10707,14 @@ nodes = (
 (360,530,o),
 (265,530,cs),
 (158,530,o),
-(83,475,o),
-(63,385,c),
-(158,385,l),
-(168,425,o),
+(83,485,o),
+(63,395,c),
+(158,395,l),
+(168,435,o),
 (212,450,o),
 (265,450,cs),
 (375,450,o),
-(390,390,o),
+(390,400,o),
 (390,300,c),
 (245,300,ls),
 (95,300,o),
@@ -10787,14 +10837,14 @@ nodes = (
 (356,540,o),
 (275,540,cs),
 (148,540,o),
-(68,475,o),
-(48,365,c),
-(193,365,l),
-(203,395,o),
+(68,485,o),
+(48,375,c),
+(193,375,l),
+(201,405,o),
 (222,430,o),
 (275,430,cs),
-(365,430,o),
-(380,380,o),
+(355,430,o),
+(380,395,o),
 (380,310,c),
 (255,310,ls),
 (95,310,o),
@@ -10815,8 +10865,8 @@ nodes = (
 (185,220,o),
 (265,220,cs),
 (380,220,l),
-(380,130,o),
-(315,100,o),
+(380,160,o),
+(360,100,o),
 (235,100,cs)
 );
 },
@@ -13125,6 +13175,42 @@ width = 645;
 );
 subCategory = Lowercase;
 unicode = 103;
+},
+{
+glyphname = gacute;
+kernLeft = g;
+kernRight = g;
+lastChange = "2026-12-30 15:08:57 +0000";
+layers = (
+{
+layerId = "05246BF3-0764-4143-87C4-5D2B296D3790";
+shapes = (
+{
+ref = g;
+},
+{
+pos = (197,10);
+ref = acutecomb;
+}
+);
+width = 615;
+},
+{
+layerId = "B51EB05F-9FBB-4087-814F-400611B2D4B0";
+shapes = (
+{
+ref = g;
+},
+{
+pos = (192,10);
+ref = acutecomb;
+}
+);
+width = 645;
+}
+);
+subCategory = Lowercase;
+unicode = 501;
 },
 {
 glyphname = gbreve;
@@ -21366,7 +21452,7 @@ unicode = 64258;
 },
 {
 glyphname = ordfeminine;
-lastChange = "2026-01-03 15:47:33 +0000";
+lastChange = "2026-12-30 14:33:25 +0000";
 layers = (
 {
 layerId = "05246BF3-0764-4143-87C4-5D2B296D3790";
@@ -39294,6 +39380,7 @@ kerningLTR = {
 "@MMK_L_E" = {
 "@MMK_R_J" = -15;
 "@MMK_R_Y" = -20;
+"@MMK_R_v" = -50;
 };
 "@MMK_L_F" = {
 "@MMK_R_A" = -44;
@@ -40687,6 +40774,7 @@ trademark = 10;
 "@MMK_R_at" = -10;
 "@MMK_R_c" = -10;
 "@MMK_R_trademark" = 10;
+"@MMK_R_v" = -30;
 idieresis = 60;
 };
 "@MMK_L_F" = {
@@ -42139,5 +42227,5 @@ name = vStem0;
 );
 unitsPerEm = 1000;
 versionMajor = 1;
-versionMinor = 0;
+versionMinor = 1;
 }
